@@ -1,0 +1,35 @@
+# Audio files
+*.wav
+*.mp3
+*.flac
+*.ogg
+
+# Large data
+data/
+dataset/
+datasets/
+
+# ML checkpoints
+*.pt
+*.pth
+*.ckpt
+*.onnx
+
+# Numpy / Torch
+*.npy
+*.npz
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual env
+venv/
+.env/
+
+# Logs
+*.log
+
+pretrained_models/
+
+data/
